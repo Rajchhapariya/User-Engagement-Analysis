@@ -1,6 +1,6 @@
 # User Engagement Analysis for Restaurant Success
 
-## 📊 Project Overview
+## Project Overview
 
 This project analyzes how user engagement metrics influence restaurant success using Yelp data.  
 The goal is to understand whether reviews, tips, check-ins, sentiment, and elite user activity contribute to higher ratings and sustained business growth.
@@ -9,7 +9,7 @@ The analysis leverages SQL, Python, and statistical techniques to uncover data-d
 
 ---
 
-## 🎯 Business Problem
+## Business Problem
 
 In a competitive restaurant industry, understanding what drives customer engagement and business success is crucial.
 
@@ -23,7 +23,7 @@ This project investigates:
 
 ---
 
-## 📂 Dataset Overview
+## Dataset Overview
 
 - Source: Yelp Dataset (JSON format)
 - 150K+ businesses analyzed
@@ -38,7 +38,7 @@ This project investigates:
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **SQL** – Data extraction & aggregation
 - **Python (Pandas, NumPy, Matplotlib, Seaborn)** – EDA & visualization
@@ -48,41 +48,41 @@ This project investigates:
 
 ---
 
-## 🔍 Key Findings
+## Key Findings
 
-### 1️⃣ Engagement vs Ratings
+### Engagement vs Ratings
 
-- Engagement increases from 1⭐ to 4⭐ restaurants
+- Engagement increases from 1-star to 4-star restaurants
 - 4-star restaurants show the highest engagement
 - 5-star restaurants show slight engagement drop (possible saturation effect)
 
-👉 Insight: Extremely high ratings do not always mean highest engagement.
+Insight: Extremely high ratings do not always mean highest engagement.
 
 ---
 
-### 2️⃣ Correlation Between Engagement Metrics
+### Correlation Between Engagement Metrics
 
 Strong positive correlation observed between:
 - Review Count
 - Tip Count
 - Check-in Count
 
-👉 Improving one engagement metric likely increases others.
+Insight: Improving one engagement metric likely increases others.
 
 ---
 
-### 3️⃣ High-Rated vs Low-Rated Businesses
+### High-Rated vs Low-Rated Businesses
 
 High-rated restaurants:
 - Higher review count
 - Higher check-ins
 - More tips
 
-👉 Higher ratings are associated with sustained and multi-channel engagement.
+Insight: Higher ratings are associated with sustained and multi-channel engagement.
 
 ---
 
-### 4️⃣ Geographic Insights
+### Geographic Insights
 
 Top-performing city:
 - **Philadelphia**
@@ -92,11 +92,11 @@ Other strong markets:
 - Indianapolis
 - Tucson
 
-👉 Location significantly impacts restaurant success.
+Insight: Location significantly impacts restaurant success.
 
 ---
 
-### 5️⃣ Time Trend Analysis
+### Time Trend Analysis
 
 - COVID-related engagement drop observed
 - High-rated restaurants recovered faster
@@ -104,38 +104,37 @@ Other strong markets:
 
 ---
 
-### 6️⃣ Sentiment Metrics (Useful, Funny, Cool)
+### Sentiment Metrics (Useful, Funny, Cool)
 
 Higher counts of:
 - Useful
 - Funny
 - Cool reviews
 
-→ Correlate positively with restaurant success score
+Correlate positively with restaurant success score.
 
-👉 Quality of engagement matters, not just quantity.
+Insight: Quality of engagement matters, not just quantity.
 
 ---
 
-### 7️⃣ Elite User Impact
+### Elite User Impact
 
 - Elite users are fewer in number
 - Contribute disproportionately high review volume
 
-👉 Engaging elite users can amplify visibility and customer acquisition.
+Insight: Engaging elite users can amplify visibility and customer acquisition.
 
 ---
 
-### 8️⃣ Busiest Hours
+### Busiest Hours
 
-Peak engagement time:
-🕓 4 PM – 1 AM
+Peak engagement time: 4 PM – 1 AM
 
-👉 Restaurants should optimize staffing and operations during these hours.
+Insight: Restaurants should optimize staffing and operations during these hours.
 
 ---
 
-## 📈 Business Recommendations
+## Business Recommendations
 
 - Focus on maintaining 4+ star rating to maximize engagement.
 - Encourage reviews, check-ins, and tips simultaneously.
@@ -146,7 +145,7 @@ Peak engagement time:
 
 ---
 
-## 🚀 Conclusion
+## Conclusion
 
 Restaurant success is not determined solely by ratings.
 
@@ -156,7 +155,7 @@ Businesses that actively manage and optimize engagement channels are more likely
 
 ---
 
-## 📎 Project Files
+## Project Files
 
 - Database Creation Notebook
 - Analysis Notebook
@@ -165,7 +164,7 @@ Businesses that actively manage and optimize engagement channels are more likely
 
 ---
 
-## 📌 Author
+## Author
 
 Raj Chhapariya  
-Data Analytics Enthusiast | SQL | Python | Business Intelligence
+Data Analytics | SQL | Python | Business Intelligence
